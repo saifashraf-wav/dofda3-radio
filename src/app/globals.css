@@ -1,26 +1,91 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================
+   1. Original Figma Palette
+   ========================= */
+
+@theme {
+  /* Green palette */
+  --color-green-light: #e9f4ed;
+  --color-green-light-hover: #deeee4;
+  --color-green-light-active: #bcdcc7;
+  --color-green-normal: #268f49;
+  --color-green-hover: #228142;
+  --color-green-active: #1e723a;
+  --color-green-dark: #1d6b37;
+  --color-green-dark-hover: #17562c;
+  --color-green-dark-active: #114021;
+  --color-green-darker: #0d321a;
+
+  /* Blue palette */
+  --color-blue-light: #ebedee;
+  --color-blue-light-hover: #e2e3e5;
+  --color-blue-light-active: #c2c6ca;
+  --color-blue-normal: #3b4654;
+  --color-blue-hover: #353f4c;
+  --color-blue-active: #2f3843;
+  --color-blue-dark: #2c353f;
+  --color-blue-dark-hover: #232a32;
+  --color-blue-dark-active: #1b1f26;
+  --color-blue-darker: #15191d;
 }
+
+/* =========================
+   2. Light Theme
+   ========================= */
+
+:root {
+  --background: #f5f8f4;
+  --foreground: #3b4654;
+  --sidebar: #e9f4ed;
+  --surface: #ebedee;
+  --active: #ffffff;
+  --border: #c2c6ca;
+  --accent: #268f49;
+
+  color-scheme: light;
+}
+
+/* =========================
+   3. Dark Theme
+   ========================= */
+
+.dark {
+  --background: #15191d;
+  --foreground: #ebedee;
+  --sidebar: #232a32;
+  --surface: #2c353f;
+  --active: #3b4654;
+  --border: #3b4654;
+  --accent: #81ca98;
+
+  color-scheme: dark;
+}
+
+/* =========================
+   4. Semantic Tailwind Tokens
+   ========================= */
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-sidebar: var(--sidebar);
+  --color-surface: var(--surface);
+  --color-active: var(--active);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* =========================
+   5. Global Styles
+   ========================= */
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
 }
