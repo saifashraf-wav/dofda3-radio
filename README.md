@@ -168,7 +168,7 @@ Start the development server:
 npm run dev
 ```
 
-Open http://localhost:3000 in your browser.
+Open <http://localhost:3000> in your browser.
 
 ### Environment Variables
 
@@ -259,5 +259,12 @@ This project is a demonstration prototype and
 does not claim ownership of third-party music.
 
 ---
+
+## Live Demo
+
+[Visit Dofda3 Akhdar](https://dofda3-akhdar.vercel.app/)
+
+Explore radio stations, discover music,
+and build your personal listening collection.
 
 **Dofda3 Akhdar — Find your frequency.**
